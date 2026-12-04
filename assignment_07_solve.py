@@ -172,3 +172,24 @@ print(df['target'].value_counts())
 # 2. Count the number of male (sex = 1) and female (sex = 0) patients
 print("\n--- Gender Count (1 = Male, 0 = Female) ---")
 print(df['sex'].value_counts())
+
+
+
+
+
+
+
+
+###Question 4: Data Selection Using iloc
+# 1. Select the first 10 rows of the dataset
+print("--- First 10 Rows ---")
+print(df.iloc[:10])
+
+# 2. Extract the columns representing age (index 0), sex (index 1), and cholesterol (index 4)
+print("\n--- Age, Sex, and Cholesterol Columns ---")
+print(df.iloc[:, [0, 1, 4]])
+
+# 3. Select rows from index 20 to 30 and columns from index 0 to 4
+# Note: In iloc, the stop index is exclusive, so use 31 for rows and 5 for columns to include index 30 and 4
+print("\n--- Rows 20-30 and Columns 0-4 ---")
+print(df.iloc[20:31, 0:5])
