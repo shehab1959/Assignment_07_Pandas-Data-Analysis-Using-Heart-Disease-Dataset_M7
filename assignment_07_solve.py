@@ -126,3 +126,28 @@ print(df.tail())
 # 3. Print the shape of the dataset
 print("\n--- Dataset Shape ---")
 print(f"Rows: {df.shape[0]}, Columns: {df.shape[1]}")
+
+
+
+
+
+
+
+
+###Question 2: Dataset Structure and Missing Value Analysis
+import pandas as pd
+
+file_path = r'D:\Ostad\Code\Assignment_07_Pandas Data Analysis Using Heart Disease Dataset_M7\heart.csv'
+df = pd.read_csv(file_path)
+
+# 1. Display all column names
+print("--- Column Names ---")
+print(df.columns.tolist())
+
+# 2. Show dataset information including data types and non-null counts
+print("\n--- Dataset Info ---")
+df.info()
+
+# 3. Identify missing values in each column
+print("\n--- Missing Values per Column ---")
+print(df.isnull().sum())
