@@ -151,3 +151,24 @@ df.info()
 # 3. Identify missing values in each column
 print("\n--- Missing Values per Column ---")
 print(df.isnull().sum())
+
+
+
+
+
+
+
+
+###Question 3: Categorical Data Analysis
+import pandas as pd
+
+file_path = r'D:\Ostad\Code\Assignment_07_Pandas Data Analysis Using Heart Disease Dataset_M7\heart.csv'
+df = pd.read_csv(file_path)
+
+# 1. Count the number of patients with heart disease (target = 1) and without heart disease (target = 0)
+print("--- Heart Disease Count (1 = Yes, 0 = No) ---")
+print(df['target'].value_counts())
+
+# 2. Count the number of male (sex = 1) and female (sex = 0) patients
+print("\n--- Gender Count (1 = Male, 0 = Female) ---")
+print(df['sex'].value_counts())
