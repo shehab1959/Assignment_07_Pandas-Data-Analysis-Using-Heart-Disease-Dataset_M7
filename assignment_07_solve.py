@@ -193,3 +193,28 @@ print(df.iloc[:, [0, 1, 4]])
 # Note: In iloc, the stop index is exclusive, so use 31 for rows and 5 for columns to include index 30 and 4
 print("\n--- Rows 20-30 and Columns 0-4 ---")
 print(df.iloc[20:31, 0:5])
+
+
+
+
+
+
+
+
+
+
+
+###Question 5: Data Filtering Using Conditions
+# 1. Extract all patients older than 50 years
+older_than_50 = df[df['age'] > 50]
+print("--- Patients Older Than 50 ---")
+print(older_than_50)
+
+# 2. Extract patients who have heart disease (target == 1) and a cholesterol level greater than 240
+hd_high_chol = df[(df['target'] == 1) & (df['chol'] > 240)]
+print("\n--- Patients with Heart Disease & Cholesterol > 240 ---")
+print(hd_high_chol)
+
+# 3. Count how many patients satisfy both conditions
+count_both = len(hd_high_chol) # Alternatively: hd_high_chol.shape[0]
+print(f"\nNumber of patients with heart disease and cholesterol > 240: {count_both}")
