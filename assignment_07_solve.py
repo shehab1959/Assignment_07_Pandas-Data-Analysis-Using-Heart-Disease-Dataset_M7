@@ -220,3 +220,5 @@ count_both = len(hd_high_chol) # Alternatively: hd_high_chol.shape[0]
 print(f"\nNumber of patients with heart disease and cholesterol > 240: {count_both}")
 
 #
+
+##
